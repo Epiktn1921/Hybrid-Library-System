@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гибридная система управления библиотекой</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Система управления библиотекой</h1>
+            <p class="subtitle">Гибридная интеграция: Legacy PHP SOAP + Modern Node.js REST</p>
+        </header>
+
+        <nav class="tabs">
+            <button class="tab-button active" data-tab="physical">Физические книги</button>
+            <button class="tab-button" data-tab="digital">Цифровые ресурсы</button>
+            <button class="tab-button" data-tab="admin">Админ-панель</button>
+        </nav>
+
+        <!-- Tab 1: Physical Books -->
+        <div class="tab-content active" id="physical-tab">
+            <section class="search-section">
+                <h2>Поиск физических книг</h2>
+                <div class="search-form">
+                    <input type="text" id="search-author" placeholder="Поиск по автору...">
+                    <input type="text" id="search-inventory" placeholder="Поиск по инвентарному номеру...">
+                    <button id="search-btn">🔍 Найти</button>
+                </div>
+            </section>
+
+            <section class="results-section">
+                <h3>Результаты поиска</h3>
+                <div id="physical-results">
+                    <p class="placeholder">Введите запрос для поиска книг</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Tab 2: Digital Resources -->
+        <div class="tab-content" id="digital-tab">
+            <section>
+                <h2>Каталог цифровых ресурсов</h2>
+                <div id="digital-results">
+                    <p class="placeholder">Загрузка...</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Tab 3: Admin Panel -->
+        <div class="tab-content" id="admin-tab">
+            <section>
+                <h2>Отчеты и администрирование</h2>
+                <p class="info">Отчет о просроченных книгах (генерируется через XML/XSLT)</p>
+                <iframe id="admin-frame" src="" frameborder="0"></iframe>
+            </section>
+        </div>
+    </div>
+
+    <footer>
+        <p>Практическая работа: Интеграция Legacy и Modern технологий</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
